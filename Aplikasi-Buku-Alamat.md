@@ -58,7 +58,98 @@ Aplikasi yang akan kita buat adalah aplikasi buku alamat yang memenuhi fungsiona
    * Tambahkan CSS pada file app.component.css seperti berikut :
 
      ![app component dot css](https://user-images.githubusercontent.com/62320758/80060886-e17ef980-8559-11ea-8ddd-be9cfe32d9be.PNG)
+   * Selanjutnya Membuat Card Daftar Alamat. Card daftar alamat digunakan untuk menampilkan data alamat. Komponen yang 
+     digunakan adalah Card, List, Icon, dan Button.
 
+     ![import Mattolbar dan MatButtonModule](https://user-images.githubusercontent.com/62320758/80078812-9aa0fc00-8579-11ea-9ad1-98c32121e8df.PNG)
+
+   * Membuat desain card pada app.component.html. Gambar pada matListAvatar mengarah pada folder src/assets. Oleh sebab 
+     itu agar gambar bisa muncul kita perlu mondownload gambar dan menambahkan gambar dengan nama avatar.png agar gambar 
+     tersebut muncul sebagai avatar pada list yang dibuat.
+     ![8 Membuat Card Daftar Alamat (2)](https://user-images.githubusercontent.com/62320758/80079902-13ed1e80-857b-11ea-9cb2-4b629df98d69.PNG)
+
+   * Lalu menambahkan css agar tampilan yang akan kita buat memiliki batas 100px di kanan dan kiri serta batas 50px di 
+     atas dan bawah.
+
+     ![8 Membuat Card Daftar Alamat (3)](https://user-images.githubusercontent.com/62320758/80080233-86f69500-857b-11ea-8257-a4fdbb0dd202.PNG)
+
+   * Selanjutnya adalah pembuatan List Menu. List menu digunakan untuk menampilkan daftar menu dalam tampilan popup yang 
+     muncul setelah sebuah tombol ditekan. Daftar menu yang akan kita tampilkan adalah Detail, Edit, dan Delete. Kita 
+     tambahkan kode HTML pada file app.component.html
+
+     ![8 Membuat List Menu](https://user-images.githubusercontent.com/62320758/80080462-ddfc6a00-857b-11ea-996d-f02c5439fd6a.PNG) 
+
+   *  Tambahkan kode pada pada app.module.ts seperti berikut ini:
+      ![8(1)](https://user-images.githubusercontent.com/62320758/80081788-9bd42800-857d-11ea-8a5b-ad7ad961cf37.PNG)
+      ![8(2)](https://user-images.githubusercontent.com/62320758/80081799-9ecf1880-857d-11ea-9767-ee179c5612e8.PNG)
+
+8. Selanjutnya kita akan membuat Dialog Penambahan Alamat. Dialog ini akan muncul sebagai popup ketika akan menambahkan 
+   alamat. Untuk menambahkan dialog ikuti langkah berikut:
+
+   * Tambahkan modul MatDialog, MatFormField, dan MatInput pada app.module.ts 
+     ![9(2)](https://user-images.githubusercontent.com/62320758/80083029-587ab900-857f-11ea-9e3c-3f07cde236b1.PNG)
+
+     ![9(1)](https://user-images.githubusercontent.com/62320758/80082883-28331a80-857f-11ea-9efd-a23a0f69b782.PNG)
+
+9. Membuat Component baru untuk membuat desain dialog. Melalui layar cmd pastikan sudah mengarah pada project 
+   Angular, tuliskan perintah : 
+
+   > ng generate tambah-alamat
+
+   ![ng generate tambah-alamat](https://user-images.githubusercontent.com/62320758/80083254-98da3700-857f-11ea-955a-ce7986c519f6.PNG)
+
+   * Kita perlu menambahkan komponen TambahAlamatComponent karena tambah alamat ditampilkan sebagai Dialog pada atribut 
+     EntryComponents yang ada pada app.module.ts.
+     ![9(4)](https://user-images.githubusercontent.com/62320758/80084127-a9d77800-8580-11ea-8174-9738128ffbc1.PNG)
+
+   * Membuat desain HTML untuk menambahkan alamat baru. Pada file tambah-alamat/tambah-alamat.component.html buatlah kode 
+     HTML berikut:
+
+     ![9 Dialog Penambahan Alamat(3)](https://user-images.githubusercontent.com/62320758/80084671-616c8a00-8581-11ea-8ca3-d140a153875b.PNG)
+
+   * Menambahkan perintah untuk menampilkan dialog dengan cara menambahkan kode pada file app.component.ts
+     ![9 Dialog Penambahan Alamat(4)](https://user-images.githubusercontent.com/62320758/80084919-be684000-8581-11ea-8727-a29b6c8983f9.PNG)
+
+   * Menambahkan trigger pada tombol TAMBAH ALAMAT yang ada pada Toolbar. Tombol tersebut digunakan untuk memanggil fungsi 
+     buatAlamat() yang sudah dibuat pada proses sebelum ini. Tambahkan perintah (click)="tambahAlamat()" pada file 
+     app.component.html.
+
+     ![9 Dialog Penambahan Alamat(5)](https://user-images.githubusercontent.com/62320758/80085251-26b72180-8582-11ea-82c1-1396fb8bdad7.PNG)
+
+10. Membuat dialog detail alamat
+    * Buatlah komponen baru dengan menuliskan perintah berikut ini pada terminal.
+      ![ng generate detail-alamat](https://user-images.githubusercontent.com/62320758/80085659-bc52b100-8582-11ea-898f-c992d49a9bef.PNG)
+
+    * Tambahkan kode HTML berikut ini pada detail-alamat.component.html seperti berikut : 
+      ![10 Dialog detail alamat component html(1)](https://user-images.githubusercontent.com/62320758/80085855-089df100-8583-11ea-9565-5e9fc2cb3835.PNG)
+
+    * Tambahkan komponen DetailAlamatComponent pada EntryComponents dalam file app.module.ts. Tambahkan komponen 
+      DetailAlamatComponent pada app.component.ts dan buat juga fungsi untuk membuka dialog.
+      ![10(1)](https://user-images.githubusercontent.com/62320758/80086319-b7dac800-8583-11ea-8812-aa59c4208200.PNG)
+      ![10(2)](https://user-images.githubusercontent.com/62320758/80086312-b5786e00-8583-11ea-9ed8-64dbef96a5dd.PNG)
+ 
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+
+  
+
+
+ 
 
      
 
