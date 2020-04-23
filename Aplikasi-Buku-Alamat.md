@@ -221,13 +221,16 @@ Aplikasi yang akan kita buat adalah aplikasi buku alamat yang memenuhi fungsiona
       ![apisevi](https://user-images.githubusercontent.com/62320758/80103231-1ca31c00-859e-11ea-8219-dae37d62bdc9.PNG)
 
     * Update file app.component.ts
+
       ![sadvfd](https://user-images.githubusercontent.com/62320758/80103519-8b807500-859e-11ea-85fb-e304bd47c113.PNG)
 
     * Jalankan aplikasi Angular dan periksa apakah data alamat yang disediakan oleh API Codeigniter sudah tesedia dengan 
       memeriksa Network pada Browser.
+
       ![ntwrk](https://user-images.githubusercontent.com/62320758/80104295-f337bf80-85a0-11ea-90cf-dc215414262a.PNG)
 
     * update file app.component.html sehingga seperti pada kode berikut:
+
       ![matlis](https://user-images.githubusercontent.com/62320758/80104626-a43e5a00-85a1-11ea-9b10-27f15da92bc7.PNG)
 
 20. Menambahkan Data Baru
@@ -240,6 +243,7 @@ Aplikasi yang akan kita buat adalah aplikasi buku alamat yang memenuhi fungsiona
       ![simpandata](https://user-images.githubusercontent.com/62320758/80105301-989f6300-85a2-11ea-8e9a-d1fce598935e.PNG)
 
     * buka file tambah-alamat.component.html dan sesuaikan sehigga kode menjadi seperti berikut ini:
+
       ![15 component dot html](https://user-images.githubusercontent.com/62320758/80105580-fcc22700-85a2-11ea-828b-b622531cd687.PNG)
 
     * tambahkan modul Form pada app.module.ts. Buka file tersebut dan sesuaikan kode dengan tambahan berikut:
