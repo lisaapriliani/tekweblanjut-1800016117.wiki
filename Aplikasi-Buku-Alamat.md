@@ -133,6 +133,31 @@ Aplikasi yang akan kita buat adalah aplikasi buku alamat yang memenuhi fungsiona
 
       ![10(3)](https://user-images.githubusercontent.com/62320758/80087215-0341a600-8585-11ea-9b65-a4c24db38f22.PNG)
 
+11. Membuat Dialog Konfirmasi Hapus Data, dialog konfirmasi hapus dibuat untuk memastikan bahwa pengguna benar-benar yakin 
+    akan menghapus data, bukan karena ketidaksengajaan.
+    * membuat komponen dialog-konfirmasi menggunakan perintah berikut ini. 
+
+      > ng g c dialog-konfirmasi
+
+      ![ng g c dialog konfirmasi](https://user-images.githubusercontent.com/62320758/80096112-4571e400-8593-11ea-9f1d-bc5a54d36c55.PNG)
+
+   *  Menambahkan DialogKonfirmasiComponent pada atribut entryComponents pada file app.module.ts.
+
+      ![11(2)](https://user-images.githubusercontent.com/62320758/80096867-81597900-8594-11ea-967d-77dfd27e2fbc.PNG)
+      ![11(1)](https://user-images.githubusercontent.com/62320758/80096869-81f20f80-8594-11ea-8fb7-bb720b7d0c43.PNG)
+
+   * Import komponen DialogKonfirmasiComponent pada app.component.ts dan tambahkan fungsi untuk menampilkan dialog.
+     ![11(4)](https://user-images.githubusercontent.com/62320758/80096860-7ef71f00-8594-11ea-9610-08b1ff75b31e.PNG)
+     ![11(3)](https://user-images.githubusercontent.com/62320758/80096865-80c0e280-8594-11ea-9caf-18adb5049b52.PNG)
+
+  *  tambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html
+     ![12(1)](https://user-images.githubusercontent.com/62320758/80097028-cda4b900-8594-11ea-9911-41d51160ba62.PNG)
+
+  * tambahkan fungsi konfirmasi() pada dialog-konfirmasi/dialog-konfirmasi.ts untuk memberikan nilai true saat pengguna 
+    menekan tombol Ya, Hapus!.
+    ![12(3)](https://user-images.githubusercontent.com/62320758/80097290-41df5c80-8595-11ea-9f66-235b9ef1d2b3.PNG)
+
+    ![12(4)](https://user-images.githubusercontent.com/62320758/80097287-3ee46c00-8595-11ea-9039-6b7cca925ecf.PNG)
 
 
  
