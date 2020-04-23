@@ -127,6 +127,14 @@ Aplikasi yang akan kita buat adalah aplikasi buku alamat yang memenuhi fungsiona
       DetailAlamatComponent pada app.component.ts dan buat juga fungsi untuk membuka dialog.
       ![10(1)](https://user-images.githubusercontent.com/62320758/80086319-b7dac800-8583-11ea-8812-aa59c4208200.PNG)
       ![10(2)](https://user-images.githubusercontent.com/62320758/80086312-b5786e00-8583-11ea-9ed8-64dbef96a5dd.PNG)
+
+    * Kemudian panggil fungsi detailAlamat() melalui tombol DETAIL pada list menu, buka app.component.html lalu tambahkan 
+      kode seperti berikut :
+
+      ![10(3)](https://user-images.githubusercontent.com/62320758/80087215-0341a600-8585-11ea-9b65-a4c24db38f22.PNG)
+
+
+
  
 
 
