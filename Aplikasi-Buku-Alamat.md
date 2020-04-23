@@ -307,6 +307,7 @@ Aplikasi yang akan kita buat adalah aplikasi buku alamat yang memenuhi fungsiona
     ![hhh](https://user-images.githubusercontent.com/62320758/80109812-27fb4500-85a8-11ea-9e58-1d0997bc962e.PNG)
 
 26. Lalu push ke github
+    ![gittttttttt](https://user-images.githubusercontent.com/62320758/80122908-63057480-85b8-11ea-90a0-0e877d30f8e4.PNG)
 
 
 
