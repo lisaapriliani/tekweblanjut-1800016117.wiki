@@ -178,6 +178,7 @@ Aplikasi yang akan kita buat adalah aplikasi buku alamat yang memenuhi fungsiona
      ![14(2)](https://user-images.githubusercontent.com/62320758/80099042-05f9c680-8598-11ea-9bfc-580dc98162c9.PNG)
 
 14. Berikutnya adalah membuat api.service.ts dengan menjalankan perintah berikut ini melalui layar console atau cmd
+
     ![ng g service api2](https://user-images.githubusercontent.com/62320758/80099254-5d983200-8598-11ea-886f-f1b3988c8fc0.PNG)
 
 15. Selanjutnya adalah membuat fungsi pada api.service.ts, tulis kode agar menjadi seperti tampilan berikut:
@@ -216,6 +217,7 @@ Aplikasi yang akan kita buat adalah aplikasi buku alamat yang memenuhi fungsiona
 
 19. Menampilkan Data pada Aplikasi Angular
     * update file api.service.ts sehingga menjadi seperti kode berikut:
+
       ![apisevi](https://user-images.githubusercontent.com/62320758/80103231-1ca31c00-859e-11ea-8219-dae37d62bdc9.PNG)
 
     * Update file app.component.ts
@@ -229,6 +231,7 @@ Aplikasi yang akan kita buat adalah aplikasi buku alamat yang memenuhi fungsiona
       ![matlis](https://user-images.githubusercontent.com/62320758/80104626-a43e5a00-85a1-11ea-9b10-27f15da92bc7.PNG)
 
 20. Menambahkan Data Baru
+
     * buka file api.service.ts dan sesuaikan kode sehingga menjadi seperti dibawah ini:
 
       ![sacve](https://user-images.githubusercontent.com/62320758/80105008-2c246400-85a2-11ea-8c68-8fdc7737701c.PNG)
@@ -243,6 +246,7 @@ Aplikasi yang akan kita buat adalah aplikasi buku alamat yang memenuhi fungsiona
       ![15 app component dot ts](https://user-images.githubusercontent.com/62320758/80105759-32ffa680-85a3-11ea-8b3e-ee2925bd45cd.PNG)
 
 21. Membuat List Daftar Alamat Otomatis Diperbarui
+
    * Untuk membuat data secara otomatis diperbarui ketika terdapat pembaruan data, buka file app.component.ts dan 
      sesuaikan kode menjadi seperti dibawah ini:
 
